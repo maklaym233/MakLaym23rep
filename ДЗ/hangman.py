@@ -43,4 +43,3 @@ def game():
             enabled = False
 
 game()
-print()
