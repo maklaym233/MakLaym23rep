@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "ДЗ/ОИТ/ДЗ ОИТ 28.10.26.md",
+                "file": "ДЗ/Введ пайт/ДЗ 18.11.26.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "ДЗ ОИТ 28.10.26"
+              "title": "ДЗ 18.11.26"
             }
           }
         ]
@@ -188,8 +188,9 @@
       "bases:Создать новую базу": false
     }
   },
-  "active": "7d389b87df6f8234",
+  "active": "1f3ef7b229bdaff7",
   "lastOpenFiles": [
+    "ДЗ/Введ пайт/ДЗ 18.11.26.md",
     "ДЗ/Введспец",
     "ДЗ/Новая папка",
     "ДЗ/Введ пайт",
